@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mohammed Rizwan | Portfolio</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --text: #0f172a;
+      --card: #ffffff;
+      --primary: #2563eb;
+      --secondary: #475569;
+      --border: #e2e8f0;
+    }
+    body.dark {
+      --bg: #0f172a;
+      --text: #f8fafc;
+      --card: #1e293b;
+      --primary: #3b82f6;
+      --secondary: #94a3b8;
+      --border: #334155;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+    body { background: var(--bg); color: var(--text); line-height: 1.6; transition: 0.3s; }
+    header { background: var(--card); border-bottom: 1px solid var(--border); position: sticky; top: 0; z-index: 100; }
+    nav { max-width: 1000px; margin: auto; display: flex; justify-content: space-between; align-items: center; padding: 1rem; flex-wrap: wrap; }
+    nav h1 { font-size: 1.3rem; color: var(--primary); }
+    nav ul { list-style: none; display: flex; gap: 1rem; flex-wrap: wrap; }
+    nav a { text-decoration: none; color: var(--text); font-weight: 500; font-size: 0.95rem; }
+    nav a:hover { color: var(--primary); }
+    .btn { background: var(--primary); color: #fff; border: none; padding: 0.5rem 1rem; border-radius: 6px; cursor: pointer; font-weight: 600; }
+    section { max-width: 1000px; margin: 2rem auto; padding: 0 1rem; }
+    .hero { text-align: center; padding: 3rem 1rem; background: var(--card); border-radius: 12px; border: 1px solid var(--border); }
+    .hero h2 { font-size: 2rem; margin-bottom: 0.5rem; }
+    .hero p { color: var(--secondary); margin-bottom: 1rem; }
+    h3 { font-size: 1.4rem; margin-bottom: 1rem; border-left: 4px solid var(--primary); padding-left: 0.75rem; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1rem; }
+    .card { background: var(--card); padding: 1.25rem; border-radius: 10px; border: 1px solid var(--border); }
+    .card h4 { margin-bottom: 0.4rem; color: var(--primary); }
+    .tags { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+    .tag { background: var(--primary); color: #fff; padding: 0.3rem 0.75rem; border-radius: 20px; font-size: 0.85rem; }
+    form { display: flex; flex-direction: column; gap: 0.75rem; max-width: 500px; }
+    input, textarea { padding: 0.7rem; border-radius: 6px; border: 1px solid var(--border); background: var(--bg); color: var(--text); }
+    footer { text-align: center; padding: 1.5rem; color: var(--secondary); font-size: 0.9rem; border-top: 1px solid var(--border); margin-top: 3rem; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <nav>
+      <h1>Mohammed Rizwan</h1>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="btn" onclick="toggleTheme()">Theme</button>
+    </nav>
+  </header>
+
+  <section id="home" class="hero">
+    <h2>Hi, I'm Mohammed Rizwan</h2>
+    <p>B.Tech Computer Science & Engineering (CSE) Student | Roll No: 2610030421</p>
+    <p>KL University Hyderabad, Aziz Nagar Campus</p>
+    <a href="#projects"><button class="btn">View My Work</button></a>
+  </section>
+
+  <section id="about">
+    <h3>About Me</h3>
+    <div class="card">
+      <p>I am a passionate Computer Science and Engineering undergraduate at KL University Hyderabad. I enjoy building responsive web applications, solving algorithmic problems in Java, and exploring IoT and embedded systems.</p>
+    </div>
+  </section>
+
+  <section id="education">
+    <h3>Education</h3>
+    <div class="grid">
+      <div class="card">
+        <h4>B.Tech in Computer Science & Engineering</h4>
+        <p><strong>KL University Hyderabad</strong> (Aziz Nagar Campus)</p>
+        <p>Roll Number: 2610030421 | 2026 – Present</p>
+      </div>
+      <div class="card">
+        <h4>Intermediate (10+2)</h4>
+        <p>Mathematics, Physics, and Chemistry (MPC)</p>
+        <p>Completed with Distinction</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h3>Technical Skills</h3>
+    <div class="card">
+      <div class="tags">
+        <span class="tag">HTML5</span>
+        <span class="tag">CSS3</span>
+        <span class="tag">JavaScript</span>
+        <span class="tag">Java</span>
+        <span class="tag">Data Structures & Algorithms</span>
+        <span class="tag">C Programming</span>
+        <span class="tag">IoT & ESP8266</span>
+        <span class="tag">Git & GitHub</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h3>Projects</h3>
+    <div class="grid">
+      <div class="card">
+        <h4>Personal Portfolio Website</h4>
+        <p>A responsive personal portfolio built with HTML, CSS, and JavaScript featuring theme switching and smooth navigation.</p>
+      </div>
+      <div class="card">
+        <h4>Smart Library Management System</h4>
+        <p>A structured system designed to track book inventory, student borrowing records, and availability efficiently.</p>
+      </div>
+      <div class="card">
+        <h4>IoT Sensor Monitoring Suite</h4>
+        <p>Hands-on hardware interfacing using ESP8266 NodeMCU with ultrasonic, PIR motion, DHT11, and LDR sensors.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h3>Contact Me</h3>
+    <div class="card">
+      <form onsubmit="handleContact(event)">
+        <input type="text" id="cname" placeholder="Your Name" required>
+        <input type="email" id="cemail" placeholder="Your Email" required>
+        <textarea id="cmsg" rows="4" placeholder="Your Message" required></textarea>
+        <button type="submit" class="btn">Send Message</button>
+      </form>
+      <p id="form-status" style="margin-top: 0.75rem; color: var(--primary); font-weight: 600;"></p>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Mohammed Rizwan (2610030421) | KL University Hyderabad</p>
+  </footer>
+
+  <script>
+    function toggleTheme() {
+      document.body.classList.toggle('dark');
+    }
+    function handleContact(e) {
+      e.preventDefault();
+      const name = document.getElementById('cname').value;
+      document.getElementById('form-status').textContent = `Thank you, ${name}! Your message has been recorded.`;
+      e.target.reset();
+    }
+  </script>
+</body>
+</html>
